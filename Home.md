@@ -1,1 +1,3 @@
-Welcome to the nav_cloning wiki!
+リンク
+
+[[データの解析の方法]]
